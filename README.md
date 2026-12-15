@@ -4,7 +4,7 @@ MMA / UFC / PRIDE analytics, fighter ratings (with KO/TKO & Submission finish we
 
 Built as a **hybrid single-repo** combining:
 - **`takedown/` (R package):** Clean `piggyback` + `arrow` Parquet loaders (`load_cv_bouts()`, `load_cv_segments()`, `load_fighter_cv_profiles()`), finish-weighted MMA Elo ratings (`calculate_mma_elo()`), and style-matchup helpers.
-- **`src/takedown_py/` + `scripts/` (Python):** Local RTX 5070 GPU pose ingestion (`pct_ground_fight`, `pct_clinch_cage`, `pct_standing_strike`, `level_changes_per_rd`, `both_stance_width`), `gemini-decision-1` multimodal combat-domain tagging, and GitHub Release publishing.
+- **`src/takedown_py/` + `scripts/` (Python):** Local RTX 5070 GPU pose ingestion (`pct_ground_fight`, `pct_clinch_cage`, `pct_standing_strike`, `level_changes_per_rd`, `both_stance_width`), `gemini-decision-2` multimodal combat-domain tagging, and GitHub Release publishing.
 - **`takedowndata/`:** Local Parquet lake (gitignored; synced via GitHub Releases & Google Drive `fptpost@gmail.com`).
 
 ## Quick Start

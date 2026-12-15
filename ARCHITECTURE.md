@@ -1,7 +1,7 @@
 # Architecture — takedownverse
 
 ```
-C:\dev\sports-forensics (Study 21: RTX 5070 Turbo MMA Pose + gemini-decision-1)
+C:\dev\sports-forensics (Study 21: RTX 5070 Turbo MMA Pose + gemini-decision-2)
         │  scripts/sync_from_forensics.py
         ▼
 takedowndata/  (Zstd Parquet: cv_bouts.parquet, cv_segments.parquet, fighter_ratings.parquet)
