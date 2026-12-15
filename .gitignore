@@ -1,0 +1,38 @@
+# Data, trained models, raw videos, and caches stay out of git (published via GitHub Releases / Drive)
+takedowndata/*.parquet
+takedowndata/*.duckdb
+takedowndata/*.csv
+takedowndata/*.jsonl
+takedowndata/frames/
+takedowndata/thumbs/
+takedowndata/videos/
+!takedowndata/README.md
+raw_cache/
+tmp_videos/
+*.mp4
+*.mkv
+*.webm
+*.parquet
+*.duckdb
+*.rds
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+takedown.Rcheck/
+*.tar.gz
+
+# OS
+.DS_Store
+Thumbs.db
