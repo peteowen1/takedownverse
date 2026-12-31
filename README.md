@@ -1,4 +1,4 @@
-# takedownverse
+# takedownverse <img src="man/figures/logo.png" align="right" height="139" alt="takedown hex logo" />
 
 MMA / UFC / PRIDE analytics, fighter ratings (with KO/TKO & Submission finish weighting), and **32-year broadcast computer-vision biomechanics** (`1993–2025`: UFC 1 NHB/BJJ → PRIDE → Modern Championship MMA).
 
